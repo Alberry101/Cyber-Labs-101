@@ -1,0 +1,12 @@
+// Project: Cyber Labs 101
+// Reference: IAM-003
+// Use Case: Entra ID Authentication Monitoring
+// Status: Validation pending
+
+SigninLogs
+| where TimeGenerated >= ago(24h)
+| where isnotempty(ResultType)
+| extend Outcome = iff(ResultType == "0",
+    "Success", "Failure")
+| summarize EventCount = count() by Outcome
+| order by EventCount desc
