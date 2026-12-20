@@ -19,7 +19,7 @@ and practical demonstrations.
 | Reference | Artefact | Evidence Status |
 |---|---|---|
 | ARCH-001 | [SOC Architecture Diagram](../assets/Cyber_Labs_101_SOC_Architecture.png) | Design Document Available |
-| AZ-001 | [Azure Virtual Machine Deployment](screenshots/AZ-001-vm-deployment.png) | Evidence Uploaded |
+| AZ-001 | [Azure Virtual Machine Deployment](AZ-001-vm-deployment.png) | Evidence Uploaded |
 | AZ-002 | Azure Monitor Agent Configuration | Pending Upload |
 | NET-001 | ICMP Connectivity Validation | Pending Upload |
 | NET-002 | Traceroute Analysis | Pending Upload |
