@@ -1,0 +1,4 @@
+index=JABE_WINDOWS_INDEX earliest=-24h latest=now
+(EventCode=4624 OR EventCode=4625)
+| stats count AS EventCount BY EventCode
+| sort -EventCount
