@@ -98,6 +98,12 @@ query results, data ingestion records,
 analytics rule configurations and investigation
 walkthroughs.
 
+### KQL Query Library
+
+| Reference | Technical Artefact | Purpose | Status |
+|---|---|---|---|
+| KQL-001 | [Authentication Event Monitoring](kql/01-authentication-events.kql) | Analyse successful and failed Windows logons | Validation pending |
+
 ## Related Documentation
 
 - [SOC Architecture](../01-architecture/README.md)
