@@ -1,2 +1,84 @@
-# Cyber-Labs-101
-Enterprise-Inspired, multi-vendor SOC engineering lab exploring cloud security, SIEM, XDR, IAM, threat intelligence, detection engineering and automation
+# Cyber Labs 101
+
+### Building an Enterprise-Inspired SOC from the Ground Up
+
+*Explore. Engineer. Secure. Investigate.*
+
+![Status](https://img.shields.io/badge/Status-Active_Development-2EA44F)
+![Cloud](https://img.shields.io/badge/Cloud-Microsoft_Azure-0078D4)
+![SIEM](https://img.shields.io/badge/SIEM-Sentinel_%26_Splunk-blue)
+![Languages](https://img.shields.io/badge/Languages-KQL_%7C_SPL_%7C_Python-orange)
+
+## About the Project
+
+Cyber Labs 101 is an independent, hands-on cybersecurity engineering initiative focused on building an enterprise-inspired, multi-vendor Security Operations Centre (SOC).
+
+The project extends beyond the operational use of security tools to explore their underlying architecture, deployment, configuration, integration and validation.
+
+## Project Objectives
+
+- Build a scalable, cost-conscious SOC environment.
+- Implement multi-vendor security monitoring.
+- Explore cloud, network, endpoint, email and identity security.
+- Develop detection engineering and threat-hunting capabilities.
+- Validate security configurations through controlled testing.
+- Explore incident response, threat intelligence and security automation.
+- Document engineering decisions, technical challenges and lessons learned.
+
+## Technology Stack
+
+| Domain | Technologies |
+|---|---|
+| Cloud Infrastructure | Microsoft Azure, Windows Server, IIS |
+| SIEM | Microsoft Sentinel, Splunk |
+| Identity Security | Microsoft Entra ID |
+| Endpoint and Email Security | Microsoft Defender, Microsoft 365 |
+| Network Security | NSGs, Windows Firewall, network segmentation |
+| Analytics | KQL, SPL, Python |
+| Vulnerability Management | Nessus and Tenable (planned) |
+| Threat Intelligence | MISP (planned) |
+
+## Implementation Progress
+
+| Capability | Status |
+|---|---|
+| Azure infrastructure | Validated |
+| Network segmentation | Configured |
+| Windows event collection | Validated |
+| Microsoft Sentinel deployment | Validated |
+| IIS web server deployment | Validated |
+| IIS telemetry integration | In progress |
+| Identity and access management | In progress |
+| Defender security integration | In progress |
+| Splunk Cloud integration | In progress |
+| Detection engineering | In progress |
+| Vulnerability management | Planned |
+| Threat intelligence | Planned |
+| Incident response and SOAR | Planned |
+| AI-assisted security operations | Exploratory |
+
+## Technical Evidence
+
+The project documents configuration records, security telemetry, connectivity tests, analytical queries, Python visualisations and controlled validation exercises.
+
+Supporting artefacts will be added incrementally as they are reviewed and sanitised.
+
+## Engineering Philosophy
+
+Cyber Labs 101 prioritises defence in depth, least privilege, interoperability, operational validation and cost optimisation.
+
+Technical challenges are treated as opportunities for continuous learning and deeper engineering understanding.
+
+## Security and Responsible Use
+
+All activities are conducted within an authorised lab environment. Sensitive infrastructure details, credentials and personal information are excluded from published evidence.
+
+## Acknowledgements
+
+The foundational implementation was inspired by [Josh Madakor's Microsoft Sentinel SOC lab tutorial](https://www.youtube.com/watch?v=g5JL2RIbThM), with independent architectural enhancements and extended multi-vendor security capabilities.
+
+---
+
+**Project status:** Active development  
+**Author:** John Albert
+
