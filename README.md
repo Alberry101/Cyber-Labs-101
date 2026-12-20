@@ -21,6 +21,8 @@
 - [Engineering Philosophy](#engineering-philosophy)
 - [Security and Responsible Use](#security-and-responsible-use)
 - [Acknowledgements](#acknowledgements)
+- [Azure Cloud Infrastructure](02-cloud-infrastructure/README.md)
+- [Network Security & Segmentation](03-network-security/README.md)
 
 ## About the Project
 
