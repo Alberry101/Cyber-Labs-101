@@ -9,6 +9,19 @@
 ![SIEM](https://img.shields.io/badge/SIEM-Sentinel_%26_Splunk-blue)
 ![Languages](https://img.shields.io/badge/Languages-KQL_%7C_SPL_%7C_Python-orange)
 
+## Project Navigation
+
+- [About the Project](#about-the-project)
+- [Project Objectives](#project-objectives)
+- [SOC Architecture](#soc-architecture)
+- [Detailed Architecture Documentation](01-architecture/README.md)
+- [Technology Stack](#technology-stack)
+- [Implementation Progress](#implementation-progress)
+- [Technical Evidence](#technical-evidence)
+- [Engineering Philosophy](#engineering-philosophy)
+- [Security and Responsible Use](#security-and-responsible-use)
+- [Acknowledgements](#acknowledgements)
+
 ## About the Project
 
 Cyber Labs 101 is an independent, hands-on cybersecurity engineering initiative focused on building an enterprise-inspired, multi-vendor Security Operations Centre (SOC).
