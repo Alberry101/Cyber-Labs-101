@@ -1,0 +1,10 @@
+// Project: Cyber Labs 101
+// Use Case: Windows Authentication Monitoring
+// Platform: Microsoft Sentinel
+// Status: Baseline query - validation required
+
+SecurityEvent
+| where TimeGenerated >= ago(24h)
+| where EventID in (4624, 4625)
+| summarize EventCount = count() by EventID
+| order by EventCount desc
