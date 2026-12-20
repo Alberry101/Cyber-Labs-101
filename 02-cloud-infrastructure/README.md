@@ -1,56 +1,74 @@
-# Cloud Infrastructure Deployment
+# Azure Cloud Infrastructure
+
+![Status](https://img.shields.io/badge/Status-Initial_Validation-2EA44F)
+![Platform](https://img.shields.io/badge/Platform-Microsoft_Azure-0078D4)
 
 ## Overview
 
-Microsoft Azure provides the foundational infrastructure for Cyber Labs 101, supporting virtualised workloads, network segmentation and centralised security monitoring.
+The cloud infrastructure provides the operational
+foundation for Cyber Labs 101, supporting an
+enterprise-inspired, multi-vendor Security
+Operations Centre (SOC) within a controlled and
+cost-conscious laboratory environment.
 
-## Deployed Infrastructure
+## Infrastructure Components
 
-| Resource | Purpose | Status |
+| Component | Purpose | Status |
 |---|---|---|
-| Windows Server VM | Security event generation and monitoring | Validated |
-| IIS Web Server VM | Web application and DMZ-style security testing | Validated |
-| Virtual Network | Workload connectivity and network segmentation | Configured |
-| Network Security Groups | Granular inbound and outbound access controls | Configured |
-| Log Analytics Workspace | Centralised telemetry collection | Validated |
-| Azure Monitor Agent | Security telemetry collection | Initial validation |
+| Azure Resource Group | Centralised resource management | Deployed |
+| Azure Virtual Network | Network connectivity and segmentation | Configured |
+| Windows Server VM | Windows security telemetry | Deployed |
+| IIS Web Server VM | Web application and security monitoring | Deployed |
+| Network Security Groups | Network access control | Configured |
+| Log Analytics Workspace | Centralised telemetry collection | Deployed |
+| Azure Monitor Agent | Security and operational data collection | Initial validation |
 
-## Implementation Approach
+## Engineering Design Decisions
 
-- Provision dedicated cloud resources.
-- Establish internal and DMZ-style network segments.
-- Restrict administrative access.
-- Configure workload-level and subnet-level network controls.
-- Establish centralised logging and monitoring.
-- Apply scheduled shutdown and resource management practices.
+- Separation of internal and DMZ-style workloads.
+- Granular network access controls.
+- Restricted administrative access.
+- Centralised security telemetry.
+- Cost-conscious resource sizing.
+- Scheduled virtual machine shutdown.
+- Incremental integration of security capabilities.
 
-## Validation Activities
+## Technical Validation
 
-- Successful virtual machine deployment and administrative connectivity.
-- ICMP connectivity and latency testing.
+Initial validation activities include:
+
+- Virtual machine deployment and connectivity.
+- Remote administrative access.
+- ICMP connectivity testing.
+- Traceroute analysis.
 - TCP port connectivity testing.
-- IIS web server deployment and HTTP response validation.
-- Initial Windows security event collection.
+- IIS web server accessibility.
+- Initial Windows security event ingestion.
 
-Further isolation and end-to-end telemetry validation remain ongoing.
-
-## Engineering Challenges
-
-Virtual machine allocation constraints, resource sizing, network access configuration and telemetry reliability have provided practical troubleshooting and engineering learning opportunities.
-
-## Supporting Evidence
-
-Sanitised deployment screenshots, configuration records and connectivity test results will be added following evidence review.
+Further network isolation and IIS telemetry
+validation remain ongoing.
 
 ## Skills Demonstrated
 
-- Azure cloud infrastructure engineering
-- Virtualisation and resource management
-- Network security configuration
+- Azure cloud infrastructure provisioning
+- Virtual machine administration
+- Cloud networking
+- Security configuration
 - Infrastructure troubleshooting
-- Technical validation
-- Cost-conscious cloud deployment
+- Resource lifecycle management
+- Cloud cost optimisation
+- Technical validation and documentation
+
+## Technical Evidence
+
+Sanitised deployment screenshots, configuration
+records and connectivity test results will be
+added as supporting evidence.
+
+## Related Documentation
+
+- [SOC Architecture and Design](../01-architecture/README.md)
 
 ---
 
-[Architecture documentation](../01-architecture/README.md) | [Return to project overview](../README.md)
+[← Back to Project Overview](../README.md)
