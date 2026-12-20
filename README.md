@@ -25,6 +25,7 @@
 - [Network Security & Segmentation](03-network-security/README.md)
 - [Sentinel & Detection Engineering](04-sentinel-detection-engineering/README.md)
 - [Splunk SIEM & SPL Analytics](05-splunk-siem/README.md)
+- [Identity, IAM, Endpoint & Email Security](06-identity-endpoint-email-security/README.md)
 
 ## About the Project
 
