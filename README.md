@@ -9,6 +9,13 @@
 ![SIEM](https://img.shields.io/badge/SIEM-Sentinel_%26_Splunk-blue)
 ![Languages](https://img.shields.io/badge/Languages-KQL_%7C_SPL_%7C_Python-orange)
 
+## Project Portfolio
+
+[Explore Cyber Labs 101 on Notion](https://app.notion.com/p/4363c2cf84ce8001ba81f4724bb26bca?source=copy_link)
+
+Project overview, architecture, implementation
+milestones, technical walkthroughs and
+engineering documentation.
 ## Project Navigation
 
 - [About the Project](#about-the-project)
