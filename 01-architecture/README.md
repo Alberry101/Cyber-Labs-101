@@ -7,7 +7,6 @@ Cyber Labs 101 explores enterprise-inspired security architecture within a contr
 ![SOC Architecture](../assets/Cyber_Labs_101_SOC_Architecture.png)
 
 ## Architecture Components
-
 - Microsoft Azure cloud infrastructure
 - Two Windows-based virtual machines
 - Internal and DMZ-style network segments
