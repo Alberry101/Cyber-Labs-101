@@ -61,9 +61,19 @@ validation remain ongoing.
 
 ## Technical Evidence
 
-Sanitised deployment screenshots, configuration
-records and connectivity test results will be
-added as supporting evidence.
+### AZ-001 — Azure Virtual Machine Deployment
+
+The following artefact documents the Azure
+virtual machine configuration supporting
+the Cyber Labs 101 infrastructure.
+
+![AZ-001 Azure Virtual Machine Deployment](../08-technical-evidence/screenshots/AZ-001-vm-deployment.png)
+
+*Figure 1 — Azure virtual machine deployment evidence (sanitised).*
+
+[View Full-Size Screenshot](../08-technical-evidence/screenshots/AZ-001-vm-deployment.png) | [Technical Evidence Register](../08-technical-evidence/README.md)
+
+
 
 ## Related Documentation
 
