@@ -27,6 +27,7 @@
 - [Splunk SIEM & SPL Analytics](05-splunk-siem/README.md)
 - [Identity, IAM, Endpoint & Email Security](06-identity-endpoint-email-security/README.md)
 - [Security Automation & Data Visualisation](07-security-automation/README.md)
+  
 
 ## About the Project
 
@@ -99,6 +100,22 @@ All activities are conducted within an authorised lab environment. Sensitive inf
 ## Acknowledgements
 
 The foundational implementation was inspired by [Josh Madakor's Microsoft Sentinel SOC lab tutorial](https://www.youtube.com/watch?v=g5JL2RIbThM), with independent architectural enhancements and extended multi-vendor security capabilities.
+
+## Related Projects & Technical Series
+
+Cyber Labs 101 forms part of a broader cybersecurity
+engineering and technical development portfolio.
+
+| Project Series | Focus | Status |
+|---|---|---|
+| Cyber Labs Series | Cybersecurity engineering and practical security laboratories | Active |
+| Python Series | Programming, data analytics and automation | Planned integration |
+| SQL Series | Data querying and analytical investigations | Planned |
+| Bash Series | Linux administration and security automation | Planned |
+| PowerShell Series | Identity, cloud and endpoint administration | Planned |
+
+Related implementations will be cross-referenced
+across repositories as the portfolio develops.
 
 ---
 
