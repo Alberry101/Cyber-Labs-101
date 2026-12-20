@@ -16,6 +16,7 @@
 Project overview, architecture, implementation
 milestones, technical walkthroughs and
 engineering documentation.
+
 ## Project Navigation
 
 - [About the Project](#about-the-project)
