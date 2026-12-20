@@ -1,8 +1,8 @@
+![Cyber Labs 101](assets/Cyber_Labs_101_Notion_Cover%20%281%29.jpeg)
 # Cyber Labs 101
-
 ### Building an Enterprise-Inspired SOC from the Ground Up
 
-*Explore. Engineer. Secure. Investigate.*
+*Explore. Engineer. Secure. Investigate.* 
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-2EA44F)
 ![Cloud](https://img.shields.io/badge/Cloud-Microsoft_Azure-0078D4)
@@ -24,7 +24,11 @@ The project extends beyond the operational use of security tools to explore thei
 - Validate security configurations through controlled testing.
 - Explore incident response, threat intelligence and security automation.
 - Document engineering decisions, technical challenges and lessons learned.
+  
+## SOC Architecture
+![Cyber Labs 101 SOC Architecture](assets/Cyber_Labs_101_SOC_Architecture.png)
 
+*The architecture continues to evolve as new security capabilities are integrated and validated.*
 ## Technology Stack
 
 | Domain | Technologies |
